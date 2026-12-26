@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "publication.pravo.gov.ru",
-  "checkedAt": "2026-12-25T11:38:36Z",
+  "checkedAt": "2026-12-26T11:05:15Z",
   "status": "unavailable",
   "daysChecked": 0,
   "daysFailed": 4,
@@ -22,9 +22,9 @@
   ],
   "candidates": [],
   "failures": [
-    "2026-12-12: <urlopen error timed out>",
     "2026-12-13: <urlopen error timed out>",
     "2026-12-14: <urlopen error timed out>",
+    "2026-12-15: <urlopen error timed out>",
     "Официальный портал недоступен три проверки подряд; остальные даты не подтверждены"
   ]
 }
